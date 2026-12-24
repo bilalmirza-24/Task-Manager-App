@@ -1,0 +1,14 @@
+# Installed packages: large, and recreated by npm install
+node_modules/
+
+# Build output: recreated by npm run build
+dist/
+
+# Your private settings and passwords
+.env
+
+# Log files
+*.log
+
+# File that macOS creates automatically
+.DS_Store
